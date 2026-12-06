@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "weekday": "周日",
-  "updated": "12-07 00:32",
+  "updated": "12-07 00:40",
   "games": [
     {
       "name": "王者荣耀",
@@ -11,17 +11,23 @@
         {
           "tag": "版本",
           "title": "12/9 大版本：S46 新赛季前瞻",
-          "desc": "两款新战令（蒙恬、蒙犽）曝光，王昭君无双新皮肤预热，曹操「影·道诡异仙」传说皮肤四选二，孙膑天使之翼皮肤升级共创。"
+          "desc": "两款新战令（蒙恬、蒙犽）曝光，王昭君无双新皮肤预热，曹操「影·道诡异仙」传说皮肤四选二，孙膑天使之翼皮肤升级共创。",
+          "url": "https://pvp.qq.com/",
+          "detail": "时间：12 月 9 日正式服版本更新，S46 新赛季同步开启\n战令：两套新战令曝光，分别给蒙恬、蒙犽，进阶版通常 388 点券、典藏版 1288 点券\n皮肤：王昭君无双新皮肤预热；曹操「影·道诡异仙」传说皮肤四选二；孙膑天使之翼皮肤升级共创\n影响：新赛季段位重置，赛季皮肤与战令奖励都要在开赛前两周冲，越往后排队越卷\n准备：本周把上赛季的战令等级领完，赛季末的段位奖励别忘结算"
         },
         {
           "tag": "福利",
           "title": "王维「翠染春山」勇者皮肤 12/4 已上线",
-          "desc": "皮肤碎片商城可换，也能商城直售。同期正式服 12/3 更新上了 6 个福利，碎片商城再上新。"
+          "desc": "皮肤碎片商城可换，也能商城直售。同期正式服 12/3 更新上了 6 个福利，碎片商城再上新。",
+          "url": "https://pvp.qq.com/",
+          "detail": "上线：12 月 4 日已上架，勇者品质\n获取：皮肤碎片商城可用碎片兑换（勇者皮通常 28 碎片），也可商城直售\n同期：正式服 12 月 3 日更新上了 6 个福利活动，碎片商城同步再上新\n建议：碎片够就直接换，勇者皮不进神秘商店，等折扣的性价比不高"
         },
         {
           "tag": "白嫖",
           "title": "12/29 更新后：累计实战 6 场领永久英雄自选包",
-          "desc": "自选范围：吕布、花木兰、曜、小乔、马可波罗。记得月底把场次打满。"
+          "desc": "自选范围：吕布、花木兰、曜、小乔、马可波罗。记得月底把场次打满。",
+          "url": "https://pvp.qq.com/",
+          "detail": "条件：12 月 29 日更新后，累计完成 6 场实战对局\n奖励：永久英雄自选包，可选吕布、花木兰、曜、小乔、马可波罗\n要点：算的是「实战」场次，人机、训练营一般不计；活动有截止时间，别拖到最后一天\n建议：月底前挑几天打满 6 场就行，选英雄按自己缺的补，曜和小乔上手门槛最低"
         }
       ]
     },
@@ -33,17 +39,23 @@
         {
           "tag": "联动",
           "title": "干物妹小埋联动 12/4 登陆蛋仔岛",
-          "desc": "小埋系列外观上线，配肥宅快乐水与薯片的主题场景。联动期通常两周左右，别错过限定款。"
+          "desc": "小埋系列外观上线，配肥宅快乐水与薯片的主题场景。联动期通常两周左右，别错过限定款。",
+          "url": "https://party.163.com/",
+          "detail": "上线：12 月 4 日登陆蛋仔岛\n内容：小埋系列外观（含肥宅快乐水、薯片主题场景与配饰）\n机制：联动外观一般走盲盒/直售两条线，限定款过期不复刻，想要就趁联动期\n周期：网易联动通常两到三周，元旦前后结束，别等到最后一天"
         },
         {
           "tag": "活动",
           "title": "月蚀龙回归 + 人形搭搭全上线",
-          "desc": "12 月初福利汇总里的两项，老玩家补图鉴的机会。"
+          "desc": "12 月初福利汇总里的两项，老玩家补图鉴的机会。",
+          "url": "https://party.163.com/",
+          "detail": "月蚀龙：老皮肤回归，之前错过的可以补图鉴\n人形搭搭：人形外观系统全量上线，可自由搭配部件\n价值：这两项属于「补票」型福利，对老玩家意义大于新玩家\n提醒：回归款常有限时折扣，先看商城折扣区再决定"
         },
         {
           "tag": "年度",
           "title": "乐园嘉年华（12 月年度庆典）",
-          "desc": "蛋仔每年 12 月的年度大活动，历届有飞船收集、花车巡游、乐园共建玩法，今年大概率同期开启。"
+          "desc": "蛋仔每年 12 月的年度大活动，历届有飞船收集、花车巡游、乐园共建玩法，今年大概率同期开启。",
+          "url": "https://party.163.com/",
+          "detail": "时间：每年 12 月的年度庆典，是蛋仔全年最大的活动\n历届内容：飞船收集、花车巡游、乐园共建、限定外观与大量代币\n预期：今年大概率同期开启，福利密度高于平时，代币和限定道具集中发放\n建议：12 月中下旬留出时间，年度活动的限定量通常不再复刻"
         }
       ]
     },
@@ -55,12 +67,16 @@
         {
           "tag": "版本",
           "title": "12/12 更新：火影之路兑换稀有奖励",
-          "desc": "官方公告已放出，回顾「火影之路」可用积分兑换稀有奖励，属于周期性回馈活动。"
+          "desc": "官方公告已放出，回顾「火影之路」可用积分兑换稀有奖励，属于周期性回馈活动。",
+          "url": "https://hyrz.qq.com/",
+          "detail": "时间：12 月 12 日更新\n内容：官方公告已放出「火影之路」积分兑换稀有奖励\n性质：周期性回馈活动，靠日常任务与对战积累积分\n建议：更新前先把手上积分攒着别乱花，兑换列表一般更新后才放出全部选项"
         },
         {
           "tag": "提醒",
           "title": "本周重点盯 12/12 更新公告",
-          "desc": "腾讯火影的版本更新通常在周四，12/12 是周五，注意公告里的忍者平衡调整与新活动入口。"
+          "desc": "腾讯火影的版本更新通常在周四，12/12 是周五，注意公告里的忍者平衡调整与新活动入口。",
+          "url": "https://hyrz.qq.com/",
+          "detail": "时间点：12 月 12 日（周五）更新，注意不是常规周四\n看点：忍者平衡性调整、新活动入口、可能的限定招募\n提醒：平衡改动会直接影响决斗场环境，改动前别急着练新阵容\n做法：公告出来先看调整列表，再决定资源投给谁"
         }
       ]
     }
@@ -73,7 +89,9 @@
         "why": "以后排查网页问题不用你截图描述了，AI 自己就能看。今天 +405 星。",
         "lang": "TypeScript",
         "star": "61.2k",
-        "inc": "405"
+        "inc": "405",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "detail": "是什么：Chrome 官方团队出的 MCP Server，把 DevTools 的能力暴露给 AI\n能干什么：抓网络请求与响应、读控制台报错、跑性能 trace、看 DOM 与样式、模拟设备\n为什么有用：以前排查网页问题要人肉截图 + 口述，现在 AI 自己连上去看\n装法：npx chrome-devtools-mcp，在 MCP 客户端里加一条配置即可\n适用：前端调试、爬虫逆向分析、自动化测试定位失败原因"
       },
       {
         "repo": "thesysdev/openui",
@@ -81,7 +99,9 @@
         "why": "做 AI 应用的话这是省掉前端一半工作量的路子。今天 +1,055 星，周榜也在。",
         "lang": "TypeScript",
         "star": "18.9k",
-        "inc": "1,055"
+        "inc": "1,055",
+        "url": "https://github.com/thesysdev/openui",
+        "detail": "是什么：生成式 UI 框架，让大模型直接输出可交互界面而不是纯文本\n原理：模型输出结构化 UI 描述，运行时渲染成真实组件\n为什么有用：做 AI 应用时，前端一半工作量是「把模型的话变成界面」，这个直接省掉\n现状：TypeScript 生态，今天 +1,055 星，周榜也在榜上，属于正在起势的项目\n适合：AI 客服、数据看板、agent 结果展示"
       },
       {
         "repo": "andrewyng/openworker",
@@ -89,32 +109,194 @@
         "why": "想搭自己的自动化流水线又不想从零写调度，可以看这个。今天 +498 星。",
         "lang": "Python",
         "star": "21.2k",
-        "inc": "498"
+        "inc": "498",
+        "url": "https://github.com/andrewyng/openworker",
+        "detail": "是什么：吴恩达团队的开放 worker 项目，把 agent 能力封装成可复用的工作任务单元\n思路：一个 worker = 一类任务的完整能力包，可以组合成流水线\n为什么有用：自己搭自动化时最难的是调度与复用，这套提供了现成的抽象\n适合：想搭个人自动化、内容流水线、批处理任务的人\n注意：项目较新，文档还在补，上手要先读 examples"
       }
     ],
     "daily": [
-      { "repo": "RinDig/icm-architect", "desc": "今日涨星第一", "lang": "Python", "star": "6.9k", "inc": "2,810" },
-      { "repo": "Niko1221/Strata", "desc": "消费级硬件跑大模型的一键推理引擎，支持 Intel/AMD/NVIDIA/Apple", "lang": "C++", "star": "53.1k", "inc": "1,171" },
-      { "repo": "thesysdev/openui", "desc": "生成式 UI 框架", "lang": "TypeScript", "star": "18.9k", "inc": "1,055" },
-      { "repo": "debpalash/VoiceStudio", "desc": "语音工作台", "lang": "Python", "star": "124.1k", "inc": "736" },
-      { "repo": "Infisical/infisical", "desc": "开源密钥与配置管理平台", "lang": "TypeScript", "star": "32.4k", "inc": "702" },
-      { "repo": "andrewyng/openworker", "desc": "吴恩达团队的 agent worker 框架", "lang": "Python", "star": "21.2k", "inc": "498" },
-      { "repo": "unslothai/unsloth", "desc": "本地微调提速框架，省显存", "lang": "Python", "star": "81.5k", "inc": "476" },
-      { "repo": "ChromeDevTools/chrome-devtools-mcp", "desc": "Chrome 官方 MCP，AI 直连 DevTools", "lang": "TypeScript", "star": "61.2k", "inc": "405" },
-      { "repo": "ArnasDon/wacrm", "desc": "WhatsApp CRM 开源方案", "lang": "TypeScript", "star": "3.5k", "inc": "357" },
-      { "repo": "jundot/omlx", "desc": "MLX 上的模型推理优化", "lang": "Python", "star": "24.7k", "inc": "307" }
+      {
+        "repo": "RinDig/icm-architect",
+        "desc": "今日涨星第一",
+        "lang": "Python",
+        "star": "6.9k",
+        "inc": "2,810",
+        "url": "https://github.com/RinDig/icm-architect",
+        "detail": "仓库：RinDig/icm-architect\n语言：Python\n总星数：6.9k\n今日涨星：+2,810\n简介：今日涨星第一\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "Niko1221/Strata",
+        "desc": "消费级硬件跑大模型的一键推理引擎，支持 Intel/AMD/NVIDIA/Apple",
+        "lang": "C++",
+        "star": "53.1k",
+        "inc": "1,171",
+        "url": "https://github.com/Niko1221/Strata",
+        "detail": "仓库：Niko1221/Strata\n语言：C++\n总星数：53.1k\n今日涨星：+1,171\n简介：消费级硬件跑大模型的一键推理引擎，支持 Intel/AMD/NVIDIA/Apple\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "desc": "生成式 UI 框架",
+        "lang": "TypeScript",
+        "star": "18.9k",
+        "inc": "1,055",
+        "url": "https://github.com/thesysdev/openui",
+        "detail": "仓库：thesysdev/openui\n语言：TypeScript\n总星数：18.9k\n今日涨星：+1,055\n简介：生成式 UI 框架\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "debpalash/VoiceStudio",
+        "desc": "语音工作台",
+        "lang": "Python",
+        "star": "124.1k",
+        "inc": "736",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "detail": "仓库：debpalash/VoiceStudio\n语言：Python\n总星数：124.1k\n今日涨星：+736\n简介：语音工作台\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "Infisical/infisical",
+        "desc": "开源密钥与配置管理平台",
+        "lang": "TypeScript",
+        "star": "32.4k",
+        "inc": "702",
+        "url": "https://github.com/Infisical/infisical",
+        "detail": "仓库：Infisical/infisical\n语言：TypeScript\n总星数：32.4k\n今日涨星：+702\n简介：开源密钥与配置管理平台\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "andrewyng/openworker",
+        "desc": "吴恩达团队的 agent worker 框架",
+        "lang": "Python",
+        "star": "21.2k",
+        "inc": "498",
+        "url": "https://github.com/andrewyng/openworker",
+        "detail": "仓库：andrewyng/openworker\n语言：Python\n总星数：21.2k\n今日涨星：+498\n简介：吴恩达团队的 agent worker 框架\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "unslothai/unsloth",
+        "desc": "本地微调提速框架，省显存",
+        "lang": "Python",
+        "star": "81.5k",
+        "inc": "476",
+        "url": "https://github.com/unslothai/unsloth",
+        "detail": "仓库：unslothai/unsloth\n语言：Python\n总星数：81.5k\n今日涨星：+476\n简介：本地微调提速框架，省显存\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "ChromeDevTools/chrome-devtools-mcp",
+        "desc": "Chrome 官方 MCP，AI 直连 DevTools",
+        "lang": "TypeScript",
+        "star": "61.2k",
+        "inc": "405",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "detail": "仓库：ChromeDevTools/chrome-devtools-mcp\n语言：TypeScript\n总星数：61.2k\n今日涨星：+405\n简介：Chrome 官方 MCP，AI 直连 DevTools\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "ArnasDon/wacrm",
+        "desc": "WhatsApp CRM 开源方案",
+        "lang": "TypeScript",
+        "star": "3.5k",
+        "inc": "357",
+        "url": "https://github.com/ArnasDon/wacrm",
+        "detail": "仓库：ArnasDon/wacrm\n语言：TypeScript\n总星数：3.5k\n今日涨星：+357\n简介：WhatsApp CRM 开源方案\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "jundot/omlx",
+        "desc": "MLX 上的模型推理优化",
+        "lang": "Python",
+        "star": "24.7k",
+        "inc": "307",
+        "url": "https://github.com/jundot/omlx",
+        "detail": "仓库：jundot/omlx\n语言：Python\n总星数：24.7k\n今日涨星：+307\n简介：MLX 上的模型推理优化\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      }
     ],
     "weekly": [
-      { "repo": "stablyai/orca", "desc": "本周涨星冠军", "lang": "TypeScript", "star": "", "inc": "14,537" },
-      { "repo": "elementalsouls/Claude-BugHunter", "desc": "Claude 驱动的漏洞挖掘", "lang": "Python", "star": "", "inc": "8,163" },
-      { "repo": "obra/superpowers", "desc": "给 agent 装「超能力」的技能集", "lang": "Shell", "star": "", "inc": "5,922" },
-      { "repo": "cathrynlavery/diagram-design", "desc": "图表设计系统", "lang": "HTML", "star": "", "inc": "4,816" },
-      { "repo": "zhouxiaoka/autoclip", "desc": "自动剪辑", "lang": "Python", "star": "", "inc": "4,478" },
-      { "repo": "mvanhorn/last30days-skill", "desc": "30 天内容回溯技能", "lang": "Python", "star": "", "inc": "4,425" },
-      { "repo": "VoltAgent/awesome-design-md", "desc": "设计规范文档合集", "lang": "", "star": "", "inc": "4,625" },
-      { "repo": "kunkundi/crossdesk", "desc": "跨设备桌面协同", "lang": "C++", "star": "", "inc": "2,930" },
-      { "repo": "p-e-w/heretic", "desc": "模型行为干预工具", "lang": "Python", "star": "", "inc": "2,158" },
-      { "repo": "thesysdev/openui", "desc": "生成式 UI", "lang": "TypeScript", "star": "18.9k", "inc": "2,111" }
+      {
+        "repo": "stablyai/orca",
+        "desc": "本周涨星冠军",
+        "lang": "TypeScript",
+        "star": "",
+        "inc": "14,537",
+        "url": "https://github.com/stablyai/orca",
+        "detail": "仓库：stablyai/orca\n语言：TypeScript\n本周涨星：+14,537\n简介：本周涨星冠军\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "desc": "Claude 驱动的漏洞挖掘",
+        "lang": "Python",
+        "star": "",
+        "inc": "8,163",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "detail": "仓库：elementalsouls/Claude-BugHunter\n语言：Python\n本周涨星：+8,163\n简介：Claude 驱动的漏洞挖掘\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "obra/superpowers",
+        "desc": "给 agent 装「超能力」的技能集",
+        "lang": "Shell",
+        "star": "",
+        "inc": "5,922",
+        "url": "https://github.com/obra/superpowers",
+        "detail": "仓库：obra/superpowers\n语言：Shell\n本周涨星：+5,922\n简介：给 agent 装「超能力」的技能集\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "desc": "图表设计系统",
+        "lang": "HTML",
+        "star": "",
+        "inc": "4,816",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "detail": "仓库：cathrynlavery/diagram-design\n语言：HTML\n本周涨星：+4,816\n简介：图表设计系统\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "zhouxiaoka/autoclip",
+        "desc": "自动剪辑",
+        "lang": "Python",
+        "star": "",
+        "inc": "4,478",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "detail": "仓库：zhouxiaoka/autoclip\n语言：Python\n本周涨星：+4,478\n简介：自动剪辑\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "mvanhorn/last30days-skill",
+        "desc": "30 天内容回溯技能",
+        "lang": "Python",
+        "star": "",
+        "inc": "4,425",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "detail": "仓库：mvanhorn/last30days-skill\n语言：Python\n本周涨星：+4,425\n简介：30 天内容回溯技能\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "VoltAgent/awesome-design-md",
+        "desc": "设计规范文档合集",
+        "lang": "",
+        "star": "",
+        "inc": "4,625",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "detail": "仓库：VoltAgent/awesome-design-md\n本周涨星：+4,625\n简介：设计规范文档合集\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "kunkundi/crossdesk",
+        "desc": "跨设备桌面协同",
+        "lang": "C++",
+        "star": "",
+        "inc": "2,930",
+        "url": "https://github.com/kunkundi/crossdesk",
+        "detail": "仓库：kunkundi/crossdesk\n语言：C++\n本周涨星：+2,930\n简介：跨设备桌面协同\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "p-e-w/heretic",
+        "desc": "模型行为干预工具",
+        "lang": "Python",
+        "star": "",
+        "inc": "2,158",
+        "url": "https://github.com/p-e-w/heretic",
+        "detail": "仓库：p-e-w/heretic\n语言：Python\n本周涨星：+2,158\n简介：模型行为干预工具\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "desc": "生成式 UI",
+        "lang": "TypeScript",
+        "star": "18.9k",
+        "inc": "2,111",
+        "url": "https://github.com/thesysdev/openui",
+        "detail": "仓库：thesysdev/openui\n语言：TypeScript\n总星数：18.9k\n本周涨星：+2,111\n简介：生成式 UI\n说明：点下方按钮直达仓库，先看 README 与最近提交再决定要不要用"
+      }
     ]
   },
   "token": [
@@ -125,7 +307,9 @@
       "note": "chat.deepseek.com 直接免费用，没有付费档。编程能力 SWE-Bench 80.6%、LiveCodeBench 93.5%，日常写代码够用。",
       "tag": "免费",
       "limit": "网页版不限量",
-      "deadline": ""
+      "deadline": "",
+      "url": "https://chat.deepseek.com/",
+      "detail": "入口：chat.deepseek.com，网页版直接免费用，无付费档\n能力：SWE-Bench 80.6%、LiveCodeBench 93.5%，编程与推理是第一梯队\n限制：高峰时段可能排队或降速；联网搜索需手动开启\n用法建议：写代码、读长文档、做数学推导都够用；对时效性要求高的先开联网\n省钱：这是目前性价比最高的「零成本主力模型」，日常任务优先用它"
     },
     {
       "name": "智谱 GLM-5.3-Flash",
@@ -134,7 +318,9 @@
       "note": "输出约 ¥2.8/M。原生多模态，主打极致低价，适合大批量跑图理解或文本清洗。",
       "tag": "低价",
       "limit": "按 token 计费",
-      "deadline": ""
+      "deadline": "",
+      "url": "https://open.bigmodel.cn/pricing",
+      "detail": "价格：输入 ¥0.8/百万 token，输出约 ¥2.8/百万 token\n能力：原生多模态，图文混合输入，主打极致低价\n适合：大批量图片理解、文本清洗、分类打标这类「量大但不难」的任务\n对比：同等任务用旗舰模型成本高一个数量级\n提示：批量任务记得开并发与缓存，长 prompt 复用能再降一截"
     },
     {
       "name": "Kimi K3 / K2.6",
@@ -143,7 +329,9 @@
       "note": "K3 已全量开源，有机器就能白嫖；K2.6 有免费额度，长文本和 Agent 编程是强项。",
       "tag": "免费",
       "limit": "开源权重 / 免费额度",
-      "deadline": ""
+      "deadline": "",
+      "url": "https://platform.moonshot.cn/",
+      "detail": "K3：已全量开源，有权重就能自己部署，无 token 费用\nK2.6：平台提供免费额度，长文本与 Agent 编程是强项\n适合：长文档处理、多轮 agent 任务、需要私有部署的场景\n注意：自部署要算 GPU 成本，量大才划算；量小直接用平台免费额度\n对比：开源权重 + 商用许可，是少数能真正「白嫖到底」的强模型"
     },
     {
       "name": "阿里云 12 月活动",
@@ -152,7 +340,9 @@
       "note": "免费试用中心 + 百炼大模型平台权益 + GPU 算力包折扣。GPU 包适合预估用量的，按量付费适合间歇测试。",
       "tag": "免费",
       "limit": "新用户为主",
-      "deadline": "12 月内"
+      "deadline": "12 月内",
+      "url": "https://free.aliyun.com/",
+      "detail": "三块权益：免费试用中心（各产品首月免费）、百炼大模型平台额度、GPU 算力包折扣\n怎么选：间歇测试用按量付费，长期跑用 GPU 包更便宜\n门槛：免费额度以新用户为主，老账号看活动页的其他档\n提醒：免费试用到期会自动转按量，记得设预算告警，别被静默扣费"
     },
     {
       "name": "省钱技巧：命中缓存输入",
@@ -161,7 +351,8 @@
       "note": "缓存价通常只有正常输入的十几分之一。长任务记得开低推理档，能省一大截 token。",
       "tag": "技巧",
       "limit": "",
-      "deadline": ""
+      "deadline": "",
+      "detail": "原理：同一段前缀（系统提示、长文档、代码库）重复请求时，命中缓存的输入按缓存价计费\n差价：缓存价通常只有正常输入的 1/10 左右，长上下文任务省得最明显\n做法：把稳定内容放前面、变化内容放后面，保持前缀不变\n叠加：长任务开低推理档，输出 token 也能砍一半\n实测：agent 类任务反复带同一份代码库，命中率能到 80% 以上"
     }
   ],
   "hot": {
@@ -169,17 +360,23 @@
       {
         "word": "夯爆了",
         "meaning": "「夯」本义是砸地基压实，闽南话里引申成「扛、抬起、涨价」，再引申为「热门、火爆、好」。「夯爆了」就是夸到顶：好到极致、强到极点。",
-        "usage": "夸颜值、夸作品、夸舞台、夸一顿饭——想说「这简直绝了」的时候用。"
+        "usage": "夸颜值、夸作品、夸舞台、夸一顿饭——想说「这简直绝了」的时候用。",
+        "url": "https://www.baidu.com/s?wd=夯爆了",
+        "detail": "来源：2026 年 12 月 1 日《咬文嚼字》发布的年度十大流行语之一\n词源：「夯」本义是砸地基压实；闽南语里引申为「扛、抬起」，再引申出涨价、火爆的意思\n走红：短视频与直播带货里高频使用，夸商品、夸舞台、夸颜值都用它\n语感：比「绝了」更土更冲，带一点夸张的兴奋感\n注意：正式场合别用，口语和弹幕里最合适"
       },
       {
         "word": "不烧心",
         "meaning": "原指吃了不反酸、胸口不烧。「烧心」是胃食管反流的症状。走红是因为 AI 漫剧里良心摊主那句「贵是贵点，但吃了不烧心」，后来泛指「靠谱、不踩雷、不闹心」。",
-        "usage": "评价商品或服务让人安心：这东西贵，但买着不烧心。"
+        "usage": "评价商品或服务让人安心：这东西贵，但买着不烧心。",
+        "url": "https://www.baidu.com/s?wd=不烧心",
+        "detail": "原义：吃了不反酸、胸口不烧，「烧心」是胃食管反流的症状\n出处：AI 漫剧里良心摊主的台词「贵是贵点，但吃了不烧心」\n引申：现在泛指「靠谱、不踩雷、不闹心」\n用法场景：评价商品、服务、甚至一段关系让人安心\n语感：带一点朴实的市井气，比「靠谱」更有画面"
       },
       {
         "word": "大结果",
         "meaning": "最早出自婚恋市场，指把找对象当资源置换、谈成就算「拿到大结果」。年轻人反过来玩梗，把凑满外卖满减、工资准时到账、睡个好觉都叫「拿到大结果」。",
-        "usage": "今天准点下班，拿到大结果。用来给平凡的小确幸鼓掌。"
+        "usage": "今天准点下班，拿到大结果。用来给平凡的小确幸鼓掌。",
+        "url": "https://www.baidu.com/s?wd=大结果",
+        "detail": "原义：婚恋市场的说法，把找对象当资源置换，谈成叫「拿到大结果」\n反转：年轻人把它挪用到日常，凑满外卖满减、工资准时到账、睡个好觉都叫「大结果」\n心理：用宏大词描述微小确幸，是一种自嘲式的解压\n语感：越小的成就配这个词越好笑\n用法：今天准点下班，拿到大结果"
       }
     ],
     "events": [
@@ -187,37 +384,43 @@
         "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
         "summary": "12 月 6 日，中国海警局发布消息，日方船只非法进入我钓鱼岛领海，海警舰艇依法采取必要管控措施并警告驱离。",
         "source": "新华社",
-        "heat": "时政"
+        "heat": "时政",
+        "detail": "背景：钓鱼岛及其附属岛屿是中国固有领土。中国海警在钓鱼岛海域开展常态化巡航执法。\n处置：对非法进入领海的日方船只，海警舰艇依法采取管控措施并警告驱离。\n信号：此类通报通常意味着该海域出现了具体挑衅行为，海警的回应属于例行维权执法。"
       },
       {
         "title": "万吨大驱 183 舰正式命名为「珠海舰」",
         "summary": "12 月 6 日，又一艘万吨级驱逐舰公开命名，舷号 183，命名「珠海舰」。",
         "source": "央广网",
-        "heat": "军事"
+        "heat": "军事",
+        "detail": "意义：万吨级驱逐舰是海军远洋作战的核心平台，公开命名通常意味着即将入列或已服役。\n命名规则：驱逐舰以省会城市、副省级城市及部分重要城市命名，「珠海」属广东省地级市。\n舷号：183 属 055 型万吨大驱序列。"
       },
       {
         "title": "国务院安委办对福建泉州、山西太原开展安全生产约谈",
         "summary": "针对近期安全生产形势，国务院安委办对两地政府主要负责人进行约谈，要求压实责任、排查隐患。",
         "source": "新华社",
-        "heat": "时政"
+        "heat": "时政",
+        "detail": "原因：近期相关地区发生安全生产事故，暴露出属地监管与隐患排查的漏洞。\n形式：约谈由国务院安委办对地方政府主要负责人进行，属于事前问责手段。\n要求：压实党政领导责任、行业监管责任与企业主体责任，限期整改。"
       },
       {
         "title": "四川舰即将加入人民海军",
         "summary": "新华社快讯：按照既定计划，四川舰即将加入人民海军序列。",
         "source": "新华社",
-        "heat": "军事"
+        "heat": "军事",
+        "detail": "舰型：四川舰属 076 型两栖攻击舰，首舰，采用电磁弹射，可搭载固定翼无人机。\n意义：076 是全球首型带电磁弹射的两栖攻击舰，作战定位介于两栖舰与轻型航母之间。\n进展：新华社「即将加入人民海军序列」的表述，通常对应入列仪式临近。"
       },
       {
         "title": "贾跃亭的法拉第未来被纳斯达克通知退市",
         "summary": "FF 收到纳斯达克退市通知，且无权享有合规整改宽限期，股价承压。",
         "source": "红星新闻",
-        "heat": "财经"
+        "heat": "财经",
+        "detail": "事件：法拉第未来（FF）收到纳斯达克退市通知，且不享有合规整改宽限期。\n原因：长期股价低于 1 美元、市值不达标，且此前已多次触发合规警告。\n影响：退市后转 OTC 场外交易，融资能力进一步受限，贾跃亭的「下周回国」梗再度被翻出。"
       },
       {
         "title": "湖南「永兴银楼」再次拍卖",
         "summary": "公告称该楼由 5 万两白银打造、含纯银 1.75 吨，评估价 1204.7 万元，再度上拍引发关注。",
         "source": "大风新闻",
-        "heat": "社会"
+        "heat": "社会",
+        "detail": "标的：湖南永兴「永兴银楼」，号称用 5 万两白银打造，含纯银 1.75 吨。\n评估：评估价 1204.7 万元，此前已流拍，此次为再度上拍。\n关注点：白银用料与实际评估价的落差、以及这类「奇观建筑」的处置难题。"
       }
     ]
   }
