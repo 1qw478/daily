@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-07",
+  "weekday": "周日",
+  "updated": "12-07 00:32",
+  "games": [
+    {
+      "name": "王者荣耀",
+      "icon": "👑",
+      "color": "#f5c451",
+      "items": [
+        {
+          "tag": "版本",
+          "title": "12/9 大版本：S46 新赛季前瞻",
+          "desc": "两款新战令（蒙恬、蒙犽）曝光，王昭君无双新皮肤预热，曹操「影·道诡异仙」传说皮肤四选二，孙膑天使之翼皮肤升级共创。"
+        },
+        {
+          "tag": "福利",
+          "title": "王维「翠染春山」勇者皮肤 12/4 已上线",
+          "desc": "皮肤碎片商城可换，也能商城直售。同期正式服 12/3 更新上了 6 个福利，碎片商城再上新。"
+        },
+        {
+          "tag": "白嫖",
+          "title": "12/29 更新后：累计实战 6 场领永久英雄自选包",
+          "desc": "自选范围：吕布、花木兰、曜、小乔、马可波罗。记得月底把场次打满。"
+        }
+      ]
+    },
+    {
+      "name": "蛋仔派对",
+      "icon": "🥚",
+      "color": "#7dd3fc",
+      "items": [
+        {
+          "tag": "联动",
+          "title": "干物妹小埋联动 12/4 登陆蛋仔岛",
+          "desc": "小埋系列外观上线，配肥宅快乐水与薯片的主题场景。联动期通常两周左右，别错过限定款。"
+        },
+        {
+          "tag": "活动",
+          "title": "月蚀龙回归 + 人形搭搭全上线",
+          "desc": "12 月初福利汇总里的两项，老玩家补图鉴的机会。"
+        },
+        {
+          "tag": "年度",
+          "title": "乐园嘉年华（12 月年度庆典）",
+          "desc": "蛋仔每年 12 月的年度大活动，历届有飞船收集、花车巡游、乐园共建玩法，今年大概率同期开启。"
+        }
+      ]
+    },
+    {
+      "name": "火影忍者手游",
+      "icon": "🍥",
+      "color": "#fb923c",
+      "items": [
+        {
+          "tag": "版本",
+          "title": "12/12 更新：火影之路兑换稀有奖励",
+          "desc": "官方公告已放出，回顾「火影之路」可用积分兑换稀有奖励，属于周期性回馈活动。"
+        },
+        {
+          "tag": "提醒",
+          "title": "本周重点盯 12/12 更新公告",
+          "desc": "腾讯火影的版本更新通常在周四，12/12 是周五，注意公告里的忍者平衡调整与新活动入口。"
+        }
+      ]
+    }
+  ],
+  "github": {
+    "picks": [
+      {
+        "repo": "ChromeDevTools/chrome-devtools-mcp",
+        "desc": "Chrome 官方出的 MCP 服务，让 AI 直接接管 DevTools：抓网络请求、看控制台、跑性能分析。",
+        "why": "以后排查网页问题不用你截图描述了，AI 自己就能看。今天 +405 星。",
+        "lang": "TypeScript",
+        "star": "61.2k",
+        "inc": "405"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "desc": "生成式 UI 框架：让大模型直接吐出可交互界面，而不是一堆文字。",
+        "why": "做 AI 应用的话这是省掉前端一半工作量的路子。今天 +1,055 星，周榜也在。",
+        "lang": "TypeScript",
+        "star": "18.9k",
+        "inc": "1,055"
+      },
+      {
+        "repo": "andrewyng/openworker",
+        "desc": "吴恩达团队的开放 worker 项目，把 agent 能力封装成可复用的工作任务单元。",
+        "why": "想搭自己的自动化流水线又不想从零写调度，可以看这个。今天 +498 星。",
+        "lang": "Python",
+        "star": "21.2k",
+        "inc": "498"
+      }
+    ],
+    "daily": [
+      { "repo": "RinDig/icm-architect", "desc": "今日涨星第一", "lang": "Python", "star": "6.9k", "inc": "2,810" },
+      { "repo": "Niko1221/Strata", "desc": "消费级硬件跑大模型的一键推理引擎，支持 Intel/AMD/NVIDIA/Apple", "lang": "C++", "star": "53.1k", "inc": "1,171" },
+      { "repo": "thesysdev/openui", "desc": "生成式 UI 框架", "lang": "TypeScript", "star": "18.9k", "inc": "1,055" },
+      { "repo": "debpalash/VoiceStudio", "desc": "语音工作台", "lang": "Python", "star": "124.1k", "inc": "736" },
+      { "repo": "Infisical/infisical", "desc": "开源密钥与配置管理平台", "lang": "TypeScript", "star": "32.4k", "inc": "702" },
+      { "repo": "andrewyng/openworker", "desc": "吴恩达团队的 agent worker 框架", "lang": "Python", "star": "21.2k", "inc": "498" },
+      { "repo": "unslothai/unsloth", "desc": "本地微调提速框架，省显存", "lang": "Python", "star": "81.5k", "inc": "476" },
+      { "repo": "ChromeDevTools/chrome-devtools-mcp", "desc": "Chrome 官方 MCP，AI 直连 DevTools", "lang": "TypeScript", "star": "61.2k", "inc": "405" },
+      { "repo": "ArnasDon/wacrm", "desc": "WhatsApp CRM 开源方案", "lang": "TypeScript", "star": "3.5k", "inc": "357" },
+      { "repo": "jundot/omlx", "desc": "MLX 上的模型推理优化", "lang": "Python", "star": "24.7k", "inc": "307" }
+    ],
+    "weekly": [
+      { "repo": "stablyai/orca", "desc": "本周涨星冠军", "lang": "TypeScript", "star": "", "inc": "14,537" },
+      { "repo": "elementalsouls/Claude-BugHunter", "desc": "Claude 驱动的漏洞挖掘", "lang": "Python", "star": "", "inc": "8,163" },
+      { "repo": "obra/superpowers", "desc": "给 agent 装「超能力」的技能集", "lang": "Shell", "star": "", "inc": "5,922" },
+      { "repo": "cathrynlavery/diagram-design", "desc": "图表设计系统", "lang": "HTML", "star": "", "inc": "4,816" },
+      { "repo": "zhouxiaoka/autoclip", "desc": "自动剪辑", "lang": "Python", "star": "", "inc": "4,478" },
+      { "repo": "mvanhorn/last30days-skill", "desc": "30 天内容回溯技能", "lang": "Python", "star": "", "inc": "4,425" },
+      { "repo": "VoltAgent/awesome-design-md", "desc": "设计规范文档合集", "lang": "", "star": "", "inc": "4,625" },
+      { "repo": "kunkundi/crossdesk", "desc": "跨设备桌面协同", "lang": "C++", "star": "", "inc": "2,930" },
+      { "repo": "p-e-w/heretic", "desc": "模型行为干预工具", "lang": "Python", "star": "", "inc": "2,158" },
+      { "repo": "thesysdev/openui", "desc": "生成式 UI", "lang": "TypeScript", "star": "18.9k", "inc": "2,111" }
+    ]
+  },
+  "token": [
+    {
+      "name": "DeepSeek V4 Pro",
+      "price": "免费",
+      "orig": "",
+      "note": "chat.deepseek.com 直接免费用，没有付费档。编程能力 SWE-Bench 80.6%、LiveCodeBench 93.5%，日常写代码够用。",
+      "tag": "免费",
+      "limit": "网页版不限量",
+      "deadline": ""
+    },
+    {
+      "name": "智谱 GLM-5.3-Flash",
+      "price": "¥0.8/M 输入",
+      "orig": "",
+      "note": "输出约 ¥2.8/M。原生多模态，主打极致低价，适合大批量跑图理解或文本清洗。",
+      "tag": "低价",
+      "limit": "按 token 计费",
+      "deadline": ""
+    },
+    {
+      "name": "Kimi K3 / K2.6",
+      "price": "免费部署",
+      "orig": "",
+      "note": "K3 已全量开源，有机器就能白嫖；K2.6 有免费额度，长文本和 Agent 编程是强项。",
+      "tag": "免费",
+      "limit": "开源权重 / 免费额度",
+      "deadline": ""
+    },
+    {
+      "name": "阿里云 12 月活动",
+      "price": "免费试用",
+      "orig": "",
+      "note": "免费试用中心 + 百炼大模型平台权益 + GPU 算力包折扣。GPU 包适合预估用量的，按量付费适合间歇测试。",
+      "tag": "免费",
+      "limit": "新用户为主",
+      "deadline": "12 月内"
+    },
+    {
+      "name": "省钱技巧：命中缓存输入",
+      "price": "省 90%+",
+      "orig": "",
+      "note": "缓存价通常只有正常输入的十几分之一。长任务记得开低推理档，能省一大截 token。",
+      "tag": "技巧",
+      "limit": "",
+      "deadline": ""
+    }
+  ],
+  "hot": {
+    "memes": [
+      {
+        "word": "夯爆了",
+        "meaning": "「夯」本义是砸地基压实，闽南话里引申成「扛、抬起、涨价」，再引申为「热门、火爆、好」。「夯爆了」就是夸到顶：好到极致、强到极点。",
+        "usage": "夸颜值、夸作品、夸舞台、夸一顿饭——想说「这简直绝了」的时候用。"
+      },
+      {
+        "word": "不烧心",
+        "meaning": "原指吃了不反酸、胸口不烧。「烧心」是胃食管反流的症状。走红是因为 AI 漫剧里良心摊主那句「贵是贵点，但吃了不烧心」，后来泛指「靠谱、不踩雷、不闹心」。",
+        "usage": "评价商品或服务让人安心：这东西贵，但买着不烧心。"
+      },
+      {
+        "word": "大结果",
+        "meaning": "最早出自婚恋市场，指把找对象当资源置换、谈成就算「拿到大结果」。年轻人反过来玩梗，把凑满外卖满减、工资准时到账、睡个好觉都叫「拿到大结果」。",
+        "usage": "今天准点下班，拿到大结果。用来给平凡的小确幸鼓掌。"
+      }
+    ],
+    "events": [
+      {
+        "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
+        "summary": "12 月 6 日，中国海警局发布消息，日方船只非法进入我钓鱼岛领海，海警舰艇依法采取必要管控措施并警告驱离。",
+        "source": "新华社",
+        "heat": "时政"
+      },
+      {
+        "title": "万吨大驱 183 舰正式命名为「珠海舰」",
+        "summary": "12 月 6 日，又一艘万吨级驱逐舰公开命名，舷号 183，命名「珠海舰」。",
+        "source": "央广网",
+        "heat": "军事"
+      },
+      {
+        "title": "国务院安委办对福建泉州、山西太原开展安全生产约谈",
+        "summary": "针对近期安全生产形势，国务院安委办对两地政府主要负责人进行约谈，要求压实责任、排查隐患。",
+        "source": "新华社",
+        "heat": "时政"
+      },
+      {
+        "title": "四川舰即将加入人民海军",
+        "summary": "新华社快讯：按照既定计划，四川舰即将加入人民海军序列。",
+        "source": "新华社",
+        "heat": "军事"
+      },
+      {
+        "title": "贾跃亭的法拉第未来被纳斯达克通知退市",
+        "summary": "FF 收到纳斯达克退市通知，且无权享有合规整改宽限期，股价承压。",
+        "source": "红星新闻",
+        "heat": "财经"
+      },
+      {
+        "title": "湖南「永兴银楼」再次拍卖",
+        "summary": "公告称该楼由 5 万两白银打造、含纯银 1.75 吨，评估价 1204.7 万元，再度上拍引发关注。",
+        "source": "大风新闻",
+        "heat": "社会"
+      }
+    ]
+  }
+}
